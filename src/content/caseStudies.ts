@@ -1,0 +1,20 @@
+export const caseStudies = [
+  { name: 'LaundryCare.biz', industry: 'Laundry Services', market: 'United States', platforms: ['Google Ads', 'SEO'], services: 'Google Ads & SEO', tone: 'blue', icon: 'globe', highlight: '200', highlightLabel: 'Monthly form submissions', metrics: [
+    ['$20,000', 'Monthly Google Search budget'], ['40,000', 'Impressions'], ['2,000', 'Clicks'], ['5%', 'CTR'], ['$10', 'CPC'], ['10%', 'Conversion rate'], ['200', 'Monthly form submissions'], ['$100', 'Cost per lead'],
+  ], details: 'Managed Google Search and Display Ads alongside SEO content strategy.', chart: [{ stage: 'Impressions', total: 40000 }, { stage: 'Clicks', total: 2000 }, { stage: 'Forms', total: 200 }] },
+  { name: 'Archish Fertility and IVF', industry: 'Healthcare', market: 'India', platforms: ['Meta Ads'], services: 'Meta Ads & Lead Generation', tone: 'violet', icon: 'activity', highlight: '300', highlightLabel: 'Monthly Instant Form leads', metrics: [
+    ['₹75,000', 'Monthly advertising spend'], ['2.5 lakh', 'Impressions'], ['1.66 lakh', 'Reach'], ['2,500', 'Clicks'], ['300', 'Monthly Instant Form leads'], ['₹250', 'Cost per lead'],
+  ], details: 'Used audience targeting, creative testing and Instant Form optimisation.', chart: [{ stage: 'Impressions', total: 250000 }, { stage: 'Reach', total: 166000 }, { stage: 'Clicks', total: 2500 }, { stage: 'Leads', total: 300 }] },
+  { name: 'Muddie Trails', industry: 'Travel & Adventure', market: 'India', platforms: ['Google Ads', 'Meta Ads', 'SEO'], services: 'Google Ads, Meta Ads & SEO', tone: 'cyan', icon: 'mountain', highlight: '850', highlightLabel: 'Monthly Google Ads conversions', metrics: [
+    ['₹1.7 lakh', 'Monthly Google Ads budget'], ['850', 'Monthly Google Ads conversions'], ['₹200', 'Google Ads CPL'], ['5%', 'CTR'], ['300', 'Monthly Meta leads'], ['₹100', 'Meta CPL'],
+  ], details: 'Supported travel SEO and tracked WhatsApp enquiries.', chart: [{ stage: 'Google conversions', total: 850 }, { stage: 'Meta leads', total: 300 }] },
+  { name: 'Share Space Whitefield', industry: 'Coworking & Commercial Spaces', market: 'India', platforms: ['Google Ads', 'SEO'], services: 'Google Ads, Local SEO & Analytics', tone: 'blue', icon: 'building', highlight: '500', highlightLabel: 'Monthly form and WhatsApp conversions', metrics: [
+    ['₹2 lakh', 'Monthly Google Search budget'], ['500', 'Monthly form and WhatsApp conversions'], ['₹400', 'Search CPL'], ['₹2 lakh', 'Monthly Google Display budget'], ['13.33 lakh', 'Display impressions'],
+  ], details: 'Managed Local SEO and GA4 conversion tracking alongside Search and Display campaigns.', chart: [{ stage: 'Display impressions', total: 1333000 }, { stage: 'Search conversions', total: 500 }] },
+  { name: 'Tales of Tribes', industry: 'Lifestyle', market: 'India', platforms: ['Google Ads', 'Meta Ads', 'SEO'], services: 'Google Ads, Meta Ads & SEO', tone: 'violet', icon: 'layers', highlight: '750', highlightLabel: 'Monthly Google Ads conversions', metrics: [
+    ['₹1.5 lakh', 'Monthly Google Ads budget'], ['750', 'Monthly Google Ads conversions'], ['₹200', 'Google Ads CPL'], ['₹50,000', 'Monthly Meta Ads budget'], ['250', 'Monthly Meta leads'], ['₹200', 'Meta CPL'],
+  ], details: 'Worked on SEO content strategy and tested ad creative across campaigns.', chart: [{ stage: 'Google conversions', total: 750 }, { stage: 'Meta leads', total: 250 }] },
+  { name: 'SpaceAdvisor', industry: 'Real Estate, Windows & Doors', market: 'India', platforms: ['Google Ads', 'Meta Ads', 'SEO'], services: 'Full-Stack Digital Marketing', tone: 'cyan', icon: 'layout', highlight: '200', highlightLabel: 'Monthly Google Ads conversions', metrics: [
+    ['₹70,000', 'Monthly Google Ads spend'], ['200', 'Monthly Google Ads conversions'], ['₹350', 'Google Ads CPL'], ['150', 'Monthly Meta leads'], ['₹200', 'Meta CPL'],
+  ], details: 'Managed website development, branding, SEO and marketing funnels.', chart: [{ stage: 'Google conversions', total: 200 }, { stage: 'Meta leads', total: 150 }] },
+]
